@@ -2,58 +2,6 @@
   "total_customers": 200,
   "chosen_k": 3,
   "silhouette_score": 0.4666,
-  "elbow_metrics": [
-    {
-      "k": 1,
-      "inertia": 400.0,
-      "silhouette": NaN
-    },
-    {
-      "k": 2,
-      "inertia": 269.6910121927639,
-      "silhouette": 0.3212707813918878
-    },
-    {
-      "k": 3,
-      "inertia": 157.70400815035947,
-      "silhouette": 0.46658474419000145
-    },
-    {
-      "k": 4,
-      "inertia": 108.92131661364357,
-      "silhouette": 0.4939069237513199
-    },
-    {
-      "k": 5,
-      "inertia": 65.56840815571682,
-      "silhouette": 0.5546571631111091
-    },
-    {
-      "k": 6,
-      "inertia": 55.057348270386,
-      "silhouette": 0.5398800926790663
-    },
-    {
-      "k": 7,
-      "inertia": 44.86475569922556,
-      "silhouette": 0.5281492781108291
-    },
-    {
-      "k": 8,
-      "inertia": 37.22818767758588,
-      "silhouette": 0.4552147906587443
-    },
-    {
-      "k": 9,
-      "inertia": 32.39226763033116,
-      "silhouette": 0.4570853966942764
-    },
-    {
-      "k": 10,
-      "inertia": 29.981897788243693,
-      "silhouette": 0.4431713026508046
-    }
-  ],
   "segments": [
     {
       "cluster_id": 0,
@@ -61,24 +9,8 @@
       "count": 38,
       "share_pct": 19.0,
       "age_mean": 40.4,
-      "age_range": [
-        19,
-        59
-      ],
       "income_mean": 87.0,
-      "income_range": [
-        70,
-        137
-      ],
-      "spending_mean": 18.6,
-      "spending_range": [
-        1,
-        40
-      ],
-      "gender_breakdown": {
-        "Male": 20,
-        "Female": 18
-      }
+      "spending_mean": 18.6
     },
     {
       "cluster_id": 1,
@@ -86,24 +18,8 @@
       "count": 39,
       "share_pct": 19.5,
       "age_mean": 32.7,
-      "age_range": [
-        27,
-        40
-      ],
       "income_mean": 86.5,
-      "income_range": [
-        69,
-        137
-      ],
-      "spending_mean": 82.1,
-      "spending_range": [
-        63,
-        97
-      ],
-      "gender_breakdown": {
-        "Female": 21,
-        "Male": 18
-      }
+      "spending_mean": 82.1
     },
     {
       "cluster_id": 2,
@@ -111,24 +27,8 @@
       "count": 123,
       "share_pct": 61.5,
       "age_mean": 40.3,
-      "age_range": [
-        18,
-        70
-      ],
       "income_mean": 44.2,
-      "income_range": [
-        15,
-        69
-      ],
-      "spending_mean": 49.8,
-      "spending_range": [
-        3,
-        99
-      ],
-      "gender_breakdown": {
-        "Female": 73,
-        "Male": 50
-      }
+      "spending_mean": 49.8
     }
   ]
 }
